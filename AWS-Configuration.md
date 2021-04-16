@@ -36,3 +36,11 @@ Cannot follow instructions in 'HOW TO START THE CLIENT' section in '/usr/local/s
 Followed instructions in backend's wiki to create Systemctl Unit. Service that executes `/usr/local/bin/noip2`.
 
 `sudo systemctl [start | enable] noip2.service`
+
+# 5. Logged in GHCR (GitHub Container Repository)
+
+[Publish Images to GHCR](https://dev.to/nikiforovall/publish-images-to-github-container-registry-ghcr-21bp)
+
+* Created token PAT: RWD_packeges with read, write, delete packages permissions
+> [!] Token copied for future uses. Cannot be revealed by GitHub again 
+* Executed `echo $GCHR_PAT | sudo docker login ghcr.io/unizar-30226-2021-03/frontend -u javiervela --password-stdin` with `GHCR_PAT=*****`
