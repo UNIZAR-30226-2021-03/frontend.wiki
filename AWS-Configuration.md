@@ -35,4 +35,4 @@ Cannot follow instructions in 'HOW TO START THE CLIENT' section in '/usr/local/s
 
 Followed instructions in backend's wiki to create Systemctl Unit. Service that executes `/usr/local/bin/noip2`.
 
-`sudo systemctl [start | enable] noip2.service
+`sudo systemctl [start | enable] noip2.service`
