@@ -44,3 +44,13 @@ Followed instructions in backend's wiki to create Systemctl Unit. Service that e
 * Created token PAT: RWD_packeges with read, write, delete packages permissions
 > [!] Token copied for future uses. Cannot be revealed by GitHub again 
 * Executed `echo $GCHR_PAT | sudo docker login ghcr.io/unizar-30226-2021-03/frontend -u javiervela --password-stdin` with `GHCR_PAT=*****`
+
+> ****
+
+# 6. Deployment Docker-compose + GitHub Actions
+
+* nginx/: Nginx-certbot Dockerfile + nginx.conf
+* app/: App Dockerfile + .dockerfile
+* deployment/: Docker-compose + start.sh
+* .github/workflows/: build-run.yml
+
