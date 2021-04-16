@@ -1,11 +1,15 @@
+[Backend's AWS Configuration](https://github.com/UNIZAR-30226-2021-03/backend/wiki/AWS-configuration)
+[Backend's NoIP Configuration](https://github.com/UNIZAR-30226-2021-03/backend/wiki/Configurar-deployment-de-app---reverse-proxy-nginx-https)
+
+
 # 1. Launch Instance AWS
 
-Configurada de manera similar a la de backend:
+Configuration similar to backend's one
 
 * Ubuntu Server
 * Free Tier eligible processor and memory
-* Mismmo Security Group que backend (80, 443, 22)
-* Clave SSH frontend_key.pem (preguntar a Javie por clave)
+* Same Security Group as backend's (80, 443, 22)
+* SSH key frontend_key.pem (preguntar a Javier por clave)
 
 # 2. Install Docker
 
@@ -17,3 +21,17 @@ Configurada de manera similar a la de backend:
 
 [Install NoIP client Ubuntu](https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/)
 
+* Chose `eth0` interface
+* Selected `keypax.sytes.net` domain name to be updated
+* 30 (default) interval for updates
+* Mail/Password: barbarosoft@gmail.com/***
+
+(Prompted on installation, may configure later with `/usr/local/bin/noip2 -C`)
+
+# 4. Configure NoIP 
+
+Cannot follow instructions in 'HOW TO START THE CLIENT' section in '/usr/local/src/noip-2.1.9-1/README.FIRST'.
+
+Followed instructions in backend's wiki to create Systemctl Unit. Service that executes `/usr/local/bin/noip2`.
+
+`sudo systemctl [start | enable] noip2.service
